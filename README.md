@@ -1,0 +1,1 @@
+# Endustriyel-Kalite-kontrol-Model
