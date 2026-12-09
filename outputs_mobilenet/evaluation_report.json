@@ -1,0 +1,145 @@
+{
+  "architecture": "mobilenet_v2",
+  "best_val_epoch": 11,
+  "best_val_acc": 0.9916666666666667,
+  "test_total": 360,
+  "test_correct": 360,
+  "test_wrong": 0,
+  "test_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "classification_report": {
+    "crazing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "inclusion": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "pitted_surface": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 360.0
+    }
+  },
+  "correct_examples": [
+    {
+      "filename": "crazing_235.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\crazing\\crazing_235.jpg",
+      "true_label": "crazing",
+      "pred_label": "crazing",
+      "correct": true,
+      "confidence": 0.999985,
+      "true_label_prob": 0.999985,
+      "top2_label": "patches",
+      "top2_prob": 1.3e-05,
+      "xml_labels": "crazing"
+    },
+    {
+      "filename": "inclusion_115.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\inclusion\\inclusion_115.jpg",
+      "true_label": "inclusion",
+      "pred_label": "inclusion",
+      "correct": true,
+      "confidence": 0.999893,
+      "true_label_prob": 0.999893,
+      "top2_label": "scratches",
+      "top2_prob": 7.5e-05,
+      "xml_labels": "inclusion"
+    },
+    {
+      "filename": "patches_115.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\patches\\patches_115.jpg",
+      "true_label": "patches",
+      "pred_label": "patches",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "crazing",
+      "top2_prob": 0.0,
+      "xml_labels": "patches"
+    },
+    {
+      "filename": "pitted_surface_167.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\pitted_surface\\pitted_surface_167.jpg",
+      "true_label": "pitted_surface",
+      "pred_label": "pitted_surface",
+      "correct": true,
+      "confidence": 0.999997,
+      "true_label_prob": 0.999997,
+      "top2_label": "rolled-in_scale",
+      "top2_prob": 2e-06,
+      "xml_labels": "pitted_surface"
+    },
+    {
+      "filename": "rolled-in_scale_215.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\rolled-in_scale\\rolled-in_scale_215.jpg",
+      "true_label": "rolled-in_scale",
+      "pred_label": "rolled-in_scale",
+      "correct": true,
+      "confidence": 0.999997,
+      "true_label_prob": 0.999997,
+      "top2_label": "scratches",
+      "top2_prob": 1e-06,
+      "xml_labels": "rolled-in_scale"
+    },
+    {
+      "filename": "scratches_186.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\scratches\\scratches_186.jpg",
+      "true_label": "scratches",
+      "pred_label": "scratches",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "patches",
+      "top2_prob": 0.0,
+      "xml_labels": "scratches"
+    }
+  ],
+  "wrong_examples": []
+}
