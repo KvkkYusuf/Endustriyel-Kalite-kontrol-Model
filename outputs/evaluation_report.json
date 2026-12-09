@@ -1,0 +1,158 @@
+{
+  "architecture": "resnet18",
+  "best_val_epoch": 13,
+  "best_val_acc": 1.0,
+  "test_total": 360,
+  "test_correct": 359,
+  "test_wrong": 1,
+  "test_accuracy": 0.997222,
+  "macro_f1": 0.997222,
+  "weighted_f1": 0.997222,
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled-in_scale",
+    "scratches"
+  ],
+  "classification_report": {
+    "crazing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "inclusion": {
+      "precision": 0.9836065573770492,
+      "recall": 1.0,
+      "f1-score": 0.9917355371900827,
+      "support": 60.0
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "pitted_surface": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "rolled-in_scale": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9915966386554622,
+      "support": 60.0
+    },
+    "accuracy": 0.9972222222222222,
+    "macro avg": {
+      "precision": 0.9972677595628415,
+      "recall": 0.9972222222222222,
+      "f1-score": 0.9972220293075909,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.9972677595628416,
+      "recall": 0.9972222222222222,
+      "f1-score": 0.9972220293075906,
+      "support": 360.0
+    }
+  },
+  "correct_examples": [
+    {
+      "filename": "crazing_251.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\crazing\\crazing_251.jpg",
+      "true_label": "crazing",
+      "pred_label": "crazing",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "patches",
+      "top2_prob": 0.0,
+      "xml_labels": "crazing"
+    },
+    {
+      "filename": "inclusion_85.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\inclusion\\inclusion_85.jpg",
+      "true_label": "inclusion",
+      "pred_label": "inclusion",
+      "correct": true,
+      "confidence": 0.999999,
+      "true_label_prob": 0.999999,
+      "top2_label": "scratches",
+      "top2_prob": 1e-06,
+      "xml_labels": "inclusion"
+    },
+    {
+      "filename": "patches_165.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\patches\\patches_165.jpg",
+      "true_label": "patches",
+      "pred_label": "patches",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "scratches",
+      "top2_prob": 0.0,
+      "xml_labels": "patches"
+    },
+    {
+      "filename": "pitted_surface_116.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\pitted_surface\\pitted_surface_116.jpg",
+      "true_label": "pitted_surface",
+      "pred_label": "pitted_surface",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "patches",
+      "top2_prob": 0.0,
+      "xml_labels": "pitted_surface"
+    },
+    {
+      "filename": "rolled-in_scale_134.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\rolled-in_scale\\rolled-in_scale_134.jpg",
+      "true_label": "rolled-in_scale",
+      "pred_label": "rolled-in_scale",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "inclusion",
+      "top2_prob": 0.0,
+      "xml_labels": "rolled-in_scale"
+    },
+    {
+      "filename": "scratches_10.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\scratches\\scratches_10.jpg",
+      "true_label": "scratches",
+      "pred_label": "scratches",
+      "correct": true,
+      "confidence": 1.0,
+      "true_label_prob": 1.0,
+      "top2_label": "patches",
+      "top2_prob": 0.0,
+      "xml_labels": "scratches"
+    }
+  ],
+  "wrong_examples": [
+    {
+      "filename": "scratches_149.jpg",
+      "path": "C:\\Users\\msi\\OneDrive\\Desktop\\Görüntü sınıflandırma\\data\\splits\\test\\scratches\\scratches_149.jpg",
+      "true_label": "scratches",
+      "pred_label": "inclusion",
+      "correct": false,
+      "confidence": 0.858503,
+      "true_label_prob": 0.134703,
+      "top2_label": "scratches",
+      "top2_prob": 0.134703,
+      "xml_labels": "scratches"
+    }
+  ]
+}

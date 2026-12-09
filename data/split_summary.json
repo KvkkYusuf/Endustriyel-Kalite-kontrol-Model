@@ -1,0 +1,36 @@
+{
+  "total_images": 1800,
+  "random_state": 42,
+  "split_totals": {
+    "train": 1080,
+    "val": 360,
+    "test": 360
+  },
+  "overlap_count": 0,
+  "per_split_class_counts": {
+    "train": {
+      "crazing": 180,
+      "inclusion": 180,
+      "patches": 180,
+      "pitted_surface": 180,
+      "rolled-in_scale": 180,
+      "scratches": 180
+    },
+    "val": {
+      "crazing": 60,
+      "inclusion": 60,
+      "patches": 60,
+      "pitted_surface": 60,
+      "rolled-in_scale": 60,
+      "scratches": 60
+    },
+    "test": {
+      "crazing": 60,
+      "inclusion": 60,
+      "patches": 60,
+      "pitted_surface": 60,
+      "rolled-in_scale": 60,
+      "scratches": 60
+    }
+  }
+}
